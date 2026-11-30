@@ -6,7 +6,7 @@
  */
 
 const NBA_DATA = {
-  asOf: '2026-11-23 (via scripts/update-rosters.mjs)',
+  asOf: '2026-11-30 (via scripts/update-rosters.mjs)',
   teams: [
     { name: 'Atlanta Hawks', abbr: 'ATL', players: [
       ['Jalen Johnson', 'SF', 24, 85],
@@ -38,14 +38,14 @@ const NBA_DATA = {
     ]},
     { name: 'Brooklyn Nets', abbr: 'BKN', players: [
       ['Michael Porter Jr.', 'SF', 28, 84],
-      ['Julius Randle', 'SF', 31, 82],
+      ['Julius Randle', 'SF', 32, 82],
       ['Terance Mann', 'PG', 30, 74],
       ['Day\'Ron Sharpe', 'C', 25, 74],
       ['Moritz Wagner', 'C', 29, 74],
       ['Noah Clowney', 'SF', 22, 72],
       ['Egor Demin', 'PG', 20, 72],
       ['Keon Ellis', 'PG', 26, 72],
-      ['Josh Minott', 'SF', 23, 70],
+      ['Josh Minott', 'SF', 24, 70],
       ['Chaney Johnson', 'SF', 24, 69],
       ['Grant Nelson', 'SF', 24, 69],
       ['Drake Powell', 'PG', 21, 69],
@@ -57,7 +57,7 @@ const NBA_DATA = {
       ['Kon Knueppel', 'PG', 21, 76],
       ['Grayson Allen', 'PG', 31, 74],
       ['Dennis Schroder', 'PG', 33, 74],
-      ['Grant Williams', 'SF', 27, 74],
+      ['Grant Williams', 'SF', 28, 74],
       ['Royce O\'Neale', 'SF', 33, 73],
       ['Moussa Diabate', 'SF', 24, 72],
       ['PJ Hall', 'C', 24, 71],
@@ -75,7 +75,7 @@ const NBA_DATA = {
       ['Patrick Williams', 'SF', 25, 74],
       ['Tre Jones', 'PG', 26, 73],
       ['Jordan Hawkins', 'PG', 24, 72],
-      ['Leonard Miller', 'SF', 22, 72],
+      ['Leonard Miller', 'SF', 23, 72],
       ['Jalen Smith', 'SF', 26, 72],
     ]},
     { name: 'Cleveland Cavaliers', abbr: 'CLE', players: [
@@ -227,7 +227,7 @@ const NBA_DATA = {
       ['Tim Hardaway Jr.', 'PG', 34, 74],
       ['Nikola Jovic', 'SF', 23, 74],
       ['Davion Mitchell', 'PG', 28, 74],
-      ['Nick Richards', 'C', 28, 74],
+      ['Nick Richards', 'C', 29, 74],
       ['Simone Fontecchio', 'SF', 30, 72],
       ['Dru Smith', 'PG', 28, 72],
       ['Keshad Johnson', 'SF', 25, 71],
@@ -314,7 +314,7 @@ const NBA_DATA = {
       ['Jamal Cain', 'SF', 27, 74],
       ['Jevon Carter', 'PG', 31, 74],
       ['Jonathan Isaac', 'SF', 29, 74],
-      ['Colin Castleton', 'C', 26, 72],
+      ['Kevin Porter Jr.', 'PG', 26, 74],
     ]},
     { name: 'Philadelphia 76ers', abbr: 'PHI', players: [
       ['Jaylen Brown', 'PG', 30, 90],
@@ -366,11 +366,11 @@ const NBA_DATA = {
       ['Keegan Murray', 'SF', 26, 76],
       ['Precious Achiuwa', 'SF', 27, 74],
       ['Ben Simmons', 'PG', 30, 74],
+      ['Gabe Vincent', 'PG', 30, 74],
       ['Leaky Black', 'SF', 27, 71],
       ['Jonathan Mogbo', 'SF', 25, 71],
       ['Daeqwon Plowden', 'PG', 28, 71],
       ['Mason Plumlee', 'C', 36, 70],
-      ['Dylan Cardwell', 'C', 24, 69],
     ]},
     { name: 'San Antonio Spurs', abbr: 'SA', players: [
       ['Victor Wembanyama', 'SF', 22, 94],
@@ -384,7 +384,7 @@ const NBA_DATA = {
       ['Luke Kornet', 'C', 31, 73],
       ['Harrison Barnes', 'SF', 34, 72],
       ['Julian Champagnie', 'SF', 25, 72],
-      ['Carter Bryant', 'SF', 20, 69],
+      ['Carter Bryant', 'SF', 21, 69],
     ]},
     { name: 'Toronto Raptors', abbr: 'TOR', players: [
       ['Kawhi Leonard', 'SF', 35, 86],
