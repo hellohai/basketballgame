@@ -6,7 +6,7 @@
  */
 
 const NBA_DATA = {
-  asOf: '2026-11-30 (via scripts/update-rosters.mjs)',
+  asOf: '2026-12-07 (via scripts/update-rosters.mjs)',
   teams: [
     { name: 'Atlanta Hawks', abbr: 'ATL', players: [
       ['Jalen Johnson', 'SF', 24, 85],
@@ -62,7 +62,7 @@ const NBA_DATA = {
       ['Moussa Diabate', 'SF', 24, 72],
       ['PJ Hall', 'C', 24, 71],
       ['Tidjane Salaun', 'SF', 21, 71],
-      ['Sion James', 'PG', 23, 69],
+      ['Sion James', 'PG', 24, 69],
     ]},
     { name: 'Chicago Bulls', abbr: 'CHI', players: [
       ['Josh Giddey', 'PG', 24, 84],
@@ -90,7 +90,7 @@ const NBA_DATA = {
       ['Riley Minix', 'SF', 26, 71],
       ['Craig Porter Jr.', 'PG', 26, 71],
       ['Nae\'Qwan Tomlin', 'SF', 25, 71],
-      ['Jaylon Tyson', 'PG', 23, 71],
+      ['Jaylon Tyson', 'PG', 24, 71],
     ]},
     { name: 'Dallas Mavericks', abbr: 'DAL', players: [
       ['Kyrie Irving', 'PG', 34, 88],
@@ -145,7 +145,7 @@ const NBA_DATA = {
       ['Brandon Williams', 'PG', 27, 74],
       ['Al Horford', 'C', 40, 73],
       ['Georges Niang', 'SF', 33, 73],
-      ['Gary Payton II', 'PG', 33, 73],
+      ['Gary Payton II', 'PG', 34, 73],
       ['Gui Santos', 'SF', 24, 72],
     ]},
     { name: 'Houston Rockets', abbr: 'HOU', players: [
@@ -219,7 +219,7 @@ const NBA_DATA = {
       ['Quinten Post', 'C', 26, 71],
     ]},
     { name: 'Miami Heat', abbr: 'MIA', players: [
-      ['Giannis Antetokounmpo', 'SF', 31, 96],
+      ['Giannis Antetokounmpo', 'SF', 32, 96],
       ['Bam Adebayo', 'C', 29, 86],
       ['Klay Thompson', 'PG', 36, 78],
       ['Andrew Wiggins', 'SF', 31, 78],
@@ -262,8 +262,8 @@ const NBA_DATA = {
     ]},
     { name: 'New Orleans Pelicans', abbr: 'NO', players: [
       ['Zion Williamson', 'SF', 26, 86],
+      ['Jalen Green', 'PG', 24, 81],
       ['Trey Murphy III', 'SF', 26, 81],
-      ['Dejounte Murray', 'PG', 30, 80],
       ['Bennedict Mathurin', 'PG', 24, 79],
       ['Jordan Poole', 'PG', 27, 78],
       ['Yves Missi', 'C', 22, 75],
@@ -272,7 +272,7 @@ const NBA_DATA = {
       ['Bryce McGowens', 'PG', 24, 74],
       ['Derik Queen', 'C', 21, 74],
       ['Trendon Watford', 'SF', 26, 74],
-      ['AJ Johnson', 'PG', 21, 71],
+      ['AJ Johnson', 'PG', 22, 71],
     ]},
     { name: 'New York Knicks', abbr: 'NY', players: [
       ['Jalen Brunson', 'PG', 30, 91],
@@ -296,7 +296,7 @@ const NBA_DATA = {
       ['Alex Caruso', 'PG', 32, 76],
       ['Jared McCain', 'PG', 22, 76],
       ['Cason Wallace', 'PG', 23, 76],
-      ['Kenrich Williams', 'PG', 31, 74],
+      ['Kenrich Williams', 'PG', 32, 74],
       ['Jaylin Williams', 'SF', 24, 72],
       ['Nique Clifford', 'PG', 24, 71],
       ['Brooks Barnhizer', 'SF', 24, 69],
@@ -332,8 +332,8 @@ const NBA_DATA = {
     ]},
     { name: 'Phoenix Suns', abbr: 'PHX', players: [
       ['Devin Booker', 'PG', 30, 90],
-      ['Jalen Green', 'PG', 24, 81],
       ['Miles Bridges', 'SF', 28, 80],
+      ['Dejounte Murray', 'PG', 30, 80],
       ['Mark Williams', 'C', 24, 77],
       ['Dillon Brooks', 'SF', 30, 76],
       ['Luke Kennard', 'PG', 30, 75],
@@ -361,7 +361,7 @@ const NBA_DATA = {
     { name: 'Sacramento Kings', abbr: 'SAC', players: [
       ['Domantas Sabonis', 'SF', 30, 85],
       ['Zach LaVine', 'PG', 31, 83],
-      ['De\'Andre Hunter', 'SF', 28, 78],
+      ['De\'Andre Hunter', 'SF', 29, 78],
       ['Malik Monk', 'PG', 28, 77],
       ['Keegan Murray', 'SF', 26, 76],
       ['Precious Achiuwa', 'SF', 27, 74],
@@ -370,7 +370,7 @@ const NBA_DATA = {
       ['Leaky Black', 'SF', 27, 71],
       ['Jonathan Mogbo', 'SF', 25, 71],
       ['Daeqwon Plowden', 'PG', 28, 71],
-      ['Mason Plumlee', 'C', 36, 70],
+      ['Dylan Cardwell', 'C', 24, 69],
     ]},
     { name: 'San Antonio Spurs', abbr: 'SA', players: [
       ['Victor Wembanyama', 'SF', 22, 94],
@@ -406,13 +406,13 @@ const NBA_DATA = {
       ['Keyonte George', 'PG', 23, 76],
       ['Ace Bailey', 'PG', 20, 75],
       ['Mo Bamba', 'C', 28, 74],
-      ['Tony Bradley', 'C', 28, 74],
       ['Isaiah Collier', 'PG', 22, 74],
       ['Josh Green', 'PG', 26, 74],
       ['Jaxson Hayes', 'C', 26, 74],
       ['Svi Mykhailiuk', 'PG', 29, 74],
       ['Jusuf Nurkic', 'C', 32, 74],
       ['Josh Okogie', 'PG', 28, 74],
+      ['Cam Thomas', 'PG', 25, 74],
     ]},
     { name: 'Washington Wizards', abbr: 'WSH', players: [
       ['Anthony Davis', 'SF', 33, 89],
